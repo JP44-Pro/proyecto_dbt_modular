@@ -1,0 +1,16 @@
+name: 'proyecto_dbt_modular'
+version: '1.0.0'
+config-version: 2
+
+profile: 'proyecto_dbt_modular'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+models:
+  proyecto_dbt_modular:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

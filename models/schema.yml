@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_clientes
+    description: "Modelo de staging para clientes"
+    columns:
+      - name: id_cliente
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_ventas
+    description: "Modelo de staging para ventas"
+    columns:
+      - name: id_venta
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_ventas_resumen
+    description: "Resumen de ventas por cliente"
+    columns:
+      - name: id_cliente
+        tests:
+          - not_null
