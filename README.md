@@ -1,15 +1,18 @@
-Welcome to your new dbt project!
+# proyecto_dbt_modular
 
-### Using the starter project
+Proyecto dbt Core conectado a Postgres usando Docker.
 
-Try running the following commands:
-- dbt run
-- dbt test
+## Estructura
+- staging
+- marts
+- macros
+- seeds
 
+## Modelos
+- stg_clientes
+- stg_ventas
+- mart_ventas_resumen
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## Objetivo
+Demostrar modelado modular en dbt usando macros Jinja y flujo colaborativo con GitHub Pull Request.
+
